@@ -1,0 +1,90 @@
+/* تنسيقات عامة نظيفة */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.img{
+  position: absolute;
+  right: 8.5em;
+  top:3em;
+  width: 10em;
+  height: 2em;
+  z-index: 0;
+}
+.img img{
+  width: 7em;
+  height: 7em;
+}
+#codeColor{
+  border: #ffe8e8 solid .2em;
+  width: 5em;
+  border-radius: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(32deg,#03a9f4,#f441a5,#ffeb3b,#03a9f4);
+  color: #0a2734;
+  transform: rotate(24deg);
+}
+#codeColor::before{
+  content: "#";
+}
+/* تنسيق الحاوية الرئيسية */
+.container {
+  width: 90%;
+  max-width: 400px;
+  padding: 1em;
+  background-color: #ffffff;
+  border-radius: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.container .clock {
+  color: #1d1d1d;
+  font-size: 2.4em;
+  font-weight: bold;
+}
+
+.container .btn {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  width: 100%;
+}
+/* الأزرار */
+button {
+  background: linear-gradient(32deg,#03a9f4,#f441a5,#ffeb3b,#03a9f4);
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  padding: 3px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+button span {
+  display: block;
+  background-color: rgb(5, 6, 45);
+  padding: 0.8em 1.2em;
+  border-radius: 6px;
+}
+button:hover span { background: none; }
+button:active { transform: scale(0.9); }
+.changbtn{
+  border-radius: 50em;
+}
+.changbtn span{
+  border-radius: 50em;
+}
